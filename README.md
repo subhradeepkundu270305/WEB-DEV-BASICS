@@ -155,7 +155,7 @@ This approach ensures **deep learning instead of superficial exposure**.
 ## 👨‍💻 Author
 
 **Subhradeep Kundu**  
-CSE Student | Fullstack Developer | Future Software Engineer  
+CSE Student | Full Stack Developer | Future Software Engineer  
 
 Building strong foundations before scaling to advanced systems.
 
